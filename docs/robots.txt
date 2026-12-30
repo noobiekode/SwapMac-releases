@@ -1,0 +1,5 @@
+# Every crawler is allowed, including AI search and assistant crawlers.
+User-agent: *
+Allow: /
+
+Sitemap: https://noobiekode.github.io/SwapMac-releases/sitemap.xml

@@ -1,0 +1,36 @@
+# SwapMac
+
+> SwapMac is a Mac app that shows what's filling your disk, explains every folder in plain English, and tells you what's safe to clear. You review before anything moves, and every cleanup goes to the Trash first, so it can be put back.
+
+- Developer: Triignite (https://www.triignite.com/)
+- Website: https://noobiekode.github.io/SwapMac-releases/
+- Download: https://github.com/noobiekode/SwapMac-releases/raw/main/SwapMac.dmg
+- Requirements: macOS 14 Sonoma or later, Apple silicon and Intel
+- Price: free to scan and explain; SwapMac Pro is a one-time $19.99 for up to 3 Macs, with lifetime updates and a 14-day free trial (no card needed)
+- Privacy: scans and results stay on the Mac. No account, analytics or ads. It only goes online to check for updates and, with Pro, to check the license.
+- Contact: content@triignite.com
+
+## Free features
+
+- Scan and explain: the whole Mac or any folder, with a plain-English note for about 200 kinds of folders, including what macOS lumps into "System Data"
+- Storage map: layers, tiles and a list, colored by safety
+- Large old files: big files not opened in months
+- Monitor: live CPU, memory, network and battery
+- Startup items: background helpers that start with the Mac, with broken ones flagged
+
+## Pro features
+
+- Safe cleanup: review caches and build files that rebuild themselves, then move them to the Trash together
+- Uninstaller: remove an app along with the caches, settings and support files it leaves behind
+- Quick Search (⌥⇧Space) and menu bar stats
+
+## Safety
+
+- Nothing is deleted outright: every cleanup moves files to the Trash, and Cleanup History puts them back until the Trash is emptied
+- A built-in never-delete list protects macOS, the main user folders, Mail, Messages, passwords, iCloud Drive and Photos
+- Only items that rebuild themselves start ticked; items an open app is using are skipped
+
+## Pages
+
+- [SwapMac home, features, pricing and FAQ](https://noobiekode.github.io/SwapMac-releases/)
+- [Privacy policy](https://noobiekode.github.io/SwapMac-releases/privacy.html)
