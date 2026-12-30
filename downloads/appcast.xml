@@ -3,6 +3,32 @@
     <channel>
         <title>SwapMac</title>
         <item>
+            <title>0.5.0</title>
+            <pubDate>Thu, 31 Dec 2026 03:16:22 +0530</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>What's new in SwapMac 0.5.0</h3>
+<ul>
+<li><b>Duplicates:</b> find exact copies of files, and photos that look alike. Files are compared on your Mac, and one copy always stays.</li>
+<li><b>Storage changes:</b> Home shows what grew between scans, by kind and by app. Summaries stay on your Mac for 30 days; change that in Settings → Monitoring.</li>
+<li><b>Commands (⌘K):</b> jump to any screen, start a scan or find big files by typing.</li>
+<li><b>Your own Home:</b> choose which cards it shows.</li>
+<li><b>Keep working while it scans,</b> and look inside items with the Space bar before you clear them.</li>
+<li><b>New names:</b> Dashboard is Home, Explained is Recommendations, Map is Storage Map, and Cleanup History is part of History.</li>
+<li><b>Safer:</b> offline data that apps keep for websites is now marked Check first.</li>
+</ul>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/noobiekode/SwapMac-releases/main/downloads/SwapMac-0.5.0.dmg" length="9129198" type="application/octet-stream" sparkle:edSignature="JjkD9wLzurUPIYBBLCnjozYyNM6w4knkClh4X0hIl5h9vjGNQXVzgyHTLCXEO4eCDPCkXyEwb08z6HzYZMBzDA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/noobiekode/SwapMac-releases/main/downloads/SwapMac11-10.delta" sparkle:deltaFrom="10" length="2002106" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="T2FMLduhr9RbFUVZ+Ok7Yn+AEMgU7Un99jc3YS/7DFaemy+YRBaaEvZEOi9rkPkLUNI50h0eIclNRPE6prjbCQ=="/>
+                <enclosure url="https://raw.githubusercontent.com/noobiekode/SwapMac-releases/main/downloads/SwapMac11-9.delta" sparkle:deltaFrom="9" length="3986918" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="K0WlIZNqLJCtT9ntIMOwlpVaIxDOnnS1yhWxMm/i9v/wrz15SgM8i6v1gvHl7K35v0xT7kOSMOvEUOdsOznADw=="/>
+                <enclosure url="https://raw.githubusercontent.com/noobiekode/SwapMac-releases/main/downloads/SwapMac11-8.delta" sparkle:deltaFrom="8" length="4017710" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Yv5gvLbKRETZAevFllxi9g4qtfFsOP35uyK1wZlRcMWSGVd46dVQU0X/mVNAC8nqnKBkyfCM7nv7F6ONDaXrBA=="/>
+                <enclosure url="https://raw.githubusercontent.com/noobiekode/SwapMac-releases/main/downloads/SwapMac11-7.delta" sparkle:deltaFrom="7" length="4047302" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="WePp7Vh7uj8moM/0zzrr6d/O1Il7kHBJnFInTAFvEpHb/XQ9EePBPDIE+R1VuNM7r+oEReQXeAh0PlhnyPKpAA=="/>
+                <enclosure url="https://raw.githubusercontent.com/noobiekode/SwapMac-releases/main/downloads/SwapMac11-6.delta" sparkle:deltaFrom="6" length="4060694" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Jn5NS+4HnCRkc1yqNED/YRd9bYr5nGuJcN521ZLbRoVtBFKYqqXfzBIylOAMH29J3KPfRlZFM/3uOD43UT4vBg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.4.0</title>
             <pubDate>Thu, 31 Dec 2026 02:06:52 +0530</pubDate>
             <sparkle:version>10</sparkle:version>
@@ -47,28 +73,6 @@
                 <enclosure url="https://raw.githubusercontent.com/noobiekode/SwapMac-releases/main/downloads/SwapMac9-6.delta" sparkle:deltaFrom="6" length="928510" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="sTIBqsgnYq94wrOh3EFaby/I+YryIWvTvU9uLca5gmS/mFQTY4qMWiyWs4QLaZz9ikRH0CJqmOPx4RrCkuoxDg=="/>
                 <enclosure url="https://raw.githubusercontent.com/noobiekode/SwapMac-releases/main/downloads/SwapMac9-5.delta" sparkle:deltaFrom="5" length="964406" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FqJoNtthd0UKuY3UjFQBg8LVcCORDwi8hkhfqhyFxgSynUfe0ffR0qzJhEMsIeJE6r5+9GLXUy3+oWs37zyHCg=="/>
                 <enclosure url="https://raw.githubusercontent.com/noobiekode/SwapMac-releases/main/downloads/SwapMac9-4.delta" sparkle:deltaFrom="4" length="1020222" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PYbbXMW5KbFPWXCnZXKGqBvtZQzKrUnP46HkLPNLCgTFj/m3ig3gOswUytpEFjjBACEZk8tNxsV9ZeRg7BCxBQ=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.3.4</title>
-            <pubDate>Sun, 01 Nov 2026 02:34:35 +0530</pubDate>
-            <sparkle:version>8</sparkle:version>
-            <sparkle:shortVersionString>0.3.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What's new in SwapMac 0.3.4</h3>
-<ul>
-<li><b>Fits a half-screen window:</b> snap SwapMac to one side of the screen and Details closes by itself, so the page keeps its width. Select something and it opens again.</li>
-<li><b>Details only where it's useful:</b> it appears on the Dashboard, Explained, Map, Large Files and search, and no longer takes room on screens with nothing to select.</li>
-<li><b>Cleaner narrow layouts:</b> the Overview and Dashboard cards wrap and stack instead of squeezing their numbers.</li>
-</ul>
-]]></description>
-            <enclosure url="https://raw.githubusercontent.com/noobiekode/SwapMac-releases/main/downloads/SwapMac-0.3.4.dmg" length="8144055" type="application/octet-stream" sparkle:edSignature="vTvoqjaKEHgKcHgd1HOlZaLwHznphIlAZVCYK8Ud6pSxR+U4h7tJX+m8L+QI18oOOtjlJ4Zrsab7YJeSANGRAw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://raw.githubusercontent.com/noobiekode/SwapMac-releases/main/downloads/SwapMac8-7.delta" sparkle:deltaFrom="7" length="780150" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3pdU2bF4Ck3/d4tJVZ/IxAI04foeIF4LoVXWpa2CL2LQF8+coWMTnXFjHYPR+NqFBX+oahYQyx8QrpqBWMSXBQ=="/>
-                <enclosure url="https://raw.githubusercontent.com/noobiekode/SwapMac-releases/main/downloads/SwapMac8-6.delta" sparkle:deltaFrom="6" length="847738" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0waLBRhXrtbCDTCIfWi2uFXPImpwtDg6C1Hv/NAjMlpO4rakk5btd2SbOAyjKIE4HRWqbW6bTj+oxEvCcxhOAQ=="/>
-                <enclosure url="https://raw.githubusercontent.com/noobiekode/SwapMac-releases/main/downloads/SwapMac8-5.delta" sparkle:deltaFrom="5" length="898258" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Bx1xQVmVSCZlySj9lYmqre1jeyBSygNz9B86ITEmILAMWMwsToK+xr/VenZIzsgSQTxJ6CvTdWF+uk/rwg9tDg=="/>
-                <enclosure url="https://raw.githubusercontent.com/noobiekode/SwapMac-releases/main/downloads/SwapMac8-4.delta" sparkle:deltaFrom="4" length="980874" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FdlEOIMG/qZ3o45x3EOu65bZN4iEw2cyvdsy4KEc7ha4JjgjdjCHtTt26jNF5BwObapByZ7Qvvxu2K3XdvPfBg=="/>
-                <enclosure url="https://raw.githubusercontent.com/noobiekode/SwapMac-releases/main/downloads/SwapMac8-3.delta" sparkle:deltaFrom="3" length="1451286" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="VZpPC5vzjiAK0fIl6tDfD7+hyaIWD44Z6+aQRykRoJ+u5x1+UDk0kscfbTEE4CRQ11FsTNcCWa+EBiNZQ6gGBA=="/>
             </sparkle:deltas>
         </item>
     </channel>
